@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --dot-size: 1.4px;
+  --dot-gap: 22px;
+  --dot-opacity: 1;
+
+  /* light theme */
+  --canvas-bg: #FAFAFA;
+  --canvas-dot: #D4D4D8;
+  --surface: #FFFFFF;
+  --border: #E4E4E7;
+  --text-primary: #18181B;
+  --text-secondary: #71717A;
+  --accent: #1E2939;
+  --accent-foreground: #FFFFFF;
+  --connector: #A1A1AA;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 1px 3px rgba(0, 0, 0, .06);
+  --radius-card: 10px;
+  --radius-ctrl: 6px;
+}
+
+.dark {
+  --canvas-bg: #0B0D12;
+  --canvas-dot: #262A33;
+  --surface: #15171C;
+  --border: #262A33;
+  --text-primary: #F4F4F5;
+  --text-secondary: #9CA3AF;
+  --accent: #2A3142;
+  --accent-foreground: #F4F4F5;
+  --connector: #3F3F46;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .5);
+}
+
+* {
+  box-sizing: border-box;
+}
